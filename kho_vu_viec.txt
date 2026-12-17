@@ -1,0 +1,42 @@
+# KHO VỤ VIỆC KHỦNG HOẢNG TRUYỀN THÔNG VIỆT NAM
+# LƯU Ý CHO NHÓM NGHIÊN CỨU (2 bạn):
+# File này đang chứa 3 MỤC MẪU MÔ PHỎNG để nhóm kỹ thuật chạy thử end-to-end ngay hôm nay.
+# Trước buổi demo 25/12, hãy thay thế bằng 10–15 vụ việc THẬT tại Việt Nam đã được ít nhất
+# 2 báo uy tín đưa tin (mỗi vụ gọn 100–150 chữ, KHÔNG ghi tên cá nhân thật).
+#
+# Cấu trúc mỗi vụ:
+# ---
+# [VỤ XX] Tên vụ (Thương hiệu, tháng/năm)
+# Loại: (dịch vụ / thực phẩm / phát ngôn / nhân viên / đổ lỗi / ...)
+# Nguyên nhân: ... (2 câu)
+# Bài xin lỗi, điểm gây phản ứng: ...
+# Kết quả: ... (dịu xuống hay bùng nổ)
+# Bài học: ... (1 dòng)
+# Nguồn: (tối thiểu 2 báo uy tín)
+
+---
+[MẪU TEST 01 - MÔ PHỎNG] Chuỗi quán ăn nhanh X (tình huống giả lập để kiểm thử kỹ thuật)
+Loại: thực phẩm, thái độ nhân viên, đổ lỗi
+Nguyên nhân: Khách đăng video phản ánh món ăn có dị vật và thái độ xử lý thiếu thiện chí tại quầy. Trang chính thức phản hồi chậm và cho rằng đây là lỗi hiểu lầm từ một nhân viên mới.
+Bài xin lỗi, điểm gây phản ứng: Đổ trách nhiệm cho "bạn nhân viên mới chưa quen việc" và yêu cầu người xem "ngừng chia sẻ thông tin chưa kiểm chứng kẻo ảnh hưởng uy tín quán".
+Kết quả: Bùng nổ phản đối mạnh hơn trên TikTok và Facebook, nhiều người chụp màn hình kêu gọi tẩy chay.
+Bài học: Nhận trách nhiệm từ phía đơn vị quản lý, cam kết tạm ngưng quy trình/món lỗi để rà soát và bồi thường rõ ràng thay vì đổ cho cấp dưới.
+Nguồn: Dữ liệu mô phỏng nội bộ (chưa phải vụ thật — nhóm nghiên cứu sẽ thay thế).
+
+---
+[MẪU TEST 02 - MÔ PHỎNG] Nhãn hàng nhỏ Y (tình huống giả lập để kiểm thử kỹ thuật)
+Loại: dịch vụ, xóa bình luận, giọng bề trên
+Nguyên nhân: Khách khiếu nại sản phẩm giao sai mẫu và kém chất lượng so với ảnh quảng cáo. Bộ phận trực trang xóa bình luận tiêu cực và nhắn tin nhắc đến việc xử lý pháp lý nếu tiếp tục đăng bài.
+Bài xin lỗi, điểm gây phản ứng: "Nếu trải nghiệm chưa làm bạn hài lòng thì mong thông cảm" kèm câu đe dọa "báo cơ quan chức năng về hành vi bôi nhọ".
+Kết quả: Dư luận coi là chột dạ, lan nhanh từ Facebook sang Threads kèm ảnh chụp màn hình đoạn tin nhắn.
+Bài học: Tuyệt đối không xóa bình luận thô bạo hay dọa kiện khách phản ánh lỗi dịch vụ; ưu tiên liên hệ thiện chí và công khai chính sách đổi trả.
+Nguồn: Dữ liệu mô phỏng nội bộ (chưa phải vụ thật — nhóm nghiên cứu sẽ thay thế).
+
+---
+[MẪU TEST 03 - MÔ PHỎNG] Câu lạc bộ sinh viên Z (tình huống giả lập để kiểm thử kỹ thuật)
+Loại: phát ngôn, tổ chức sự kiện, chậm trễ
+Nguyên nhân: Sự kiện bị quá tải khiến người mua vé phải chờ lâu ngoài trời và thiếu thông báo điều phối. Ban tổ chức mất hơn 2 ngày mới đăng thông báo giải thích.
+Bài xin lỗi, điểm gây phản ứng: Nói dài dòng về "khó khăn khách quan ngoài ý muốn" và "đã nỗ lực hết sức" nhưng không công bố phương án hoàn tiền hoặc khắc phục.
+Kết quả: Các bình luận tiếp tục yêu cầu minh bạch tài chính và mốc hoàn vé cụ thể.
+Bài học: Phản hồi nhanh trong 24 giờ đầu, đi thẳng vào trách nhiệm của ban tổ chức và nêu rõ mốc thời gian hoàn tiền/xử lý.
+Nguồn: Dữ liệu mô phỏng nội bộ (chưa phải vụ thật — nhóm nghiên cứu sẽ thay thế).

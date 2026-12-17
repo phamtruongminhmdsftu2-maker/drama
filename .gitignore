@@ -1,0 +1,18 @@
+# Tuyệt đối không đưa API Key lên GitHub
+.streamlit/secrets.toml
+.env
+*.env
+
+# File tạm Python & môi trường ảo
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# File hệ điều hành & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
